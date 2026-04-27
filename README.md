@@ -2,7 +2,7 @@
 
 <div align="center">
   <h3>▶️ Before Simulation (Initial State)</h3>
-  <img src="https://github.com/user-attachments/assets/e28b1f5c-efc6-465e-bf33-3637a3f5cb16" alt="Before Simulation" width="700" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);" />
+  <img src="https://github.com/user-attachments/assets/6d8e1978-83ba-47fc-b70a-d4a4e6003d28" alt="Before Simulation" width="700" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);" />
 </div>
 
 <br/>
@@ -27,7 +27,7 @@ The application features a modern, dark-themed interactive GUI built using **Jav
 
 <div align="center">
   <h3>✅ After Simulation (Finished State)</h3>
-  <img src="https://github.com/user-attachments/assets/e1b22c5c-d97d-4eac-9239-25f0bad9de0f" alt="After Simulation" width="700" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);" />
+  <img src="https://github.com/user-attachments/assets/ac074c2d-87b6-451e-8c1a-9b4886786b78" alt="After Simulation" width="700" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);" />
 </div>
 
 <br/>
